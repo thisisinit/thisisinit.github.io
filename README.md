@@ -1,0 +1,1 @@
+A personal website featuring projects and research exploring how technology shapes creative expression, community, and collective experience.

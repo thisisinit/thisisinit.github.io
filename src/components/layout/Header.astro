@@ -1,0 +1,45 @@
+---
+import { themeConfig } from '@/config'
+import ThemeToggle from '@/components/ui/ThemeToggle.astro'
+
+const profileImage = `${import.meta.env.BASE_URL}cat.png`
+---
+
+<header>
+  <nav>
+    <a href="/" class="brand">
+      <img src={profileImage} alt="Profile photo" class="avatar" />
+      <span>{themeConfig.site.title}</span>
+    </a>
+    {themeConfig.general.themeToggle && <ThemeToggle />}
+  </nav>
+</header>
+<style>
+  header {
+    margin: 0;
+  }
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  header a {
+    font-weight: var(--font-weight-bold);
+    color: var(--text-primary);
+    text-decoration: none;
+    min-width: 3rem;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+  .avatar {
+    width: var(--profile-avatar-size);
+    height: var(--profile-avatar-size);
+    border-radius: 9999px;
+    object-fit: cover;
+    display: block;
+  }
+</style>

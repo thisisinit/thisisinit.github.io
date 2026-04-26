@@ -1,0 +1,122 @@
+---
+import AboutMeLayout from '@/layouts/AboutMeLayout.astro'
+
+const profileImage = `${import.meta.env.BASE_URL}cat.png`
+---
+
+<AboutMeLayout>
+  <section class="about-me">
+    <a href="/" class="avatar-link" aria-label="Go to home page">
+      <img src={profileImage} alt="Profile photo" class="avatar" />
+    </a>
+
+    <p class="intro">
+      I am an <strong>artist</strong> and <strong>researcher</strong> exploring the spaces where technology, creativity, and humanity
+      intersect. I work with emerging technologies, immersive media, and learning systems to craft experiences that center
+      community, connection, and social impact.
+    </p>
+
+    <section class="detail">
+      <h2>what i do:</h2>
+      <p>
+        right now, i build internal tools for work. outside of that, i make games and spend time re-learning math for
+        personal reasons. occasionally, you will find me gushing about my favorite kpop groups.
+      </p>
+    </section>
+
+    <section class="detail">
+      <h2>how do i get here:</h2>
+      <p>
+        after falling in love with art, i dabbled in theater briefly, working backstage doing sound design, set design,
+        etc. coming from a business background, i previously worked with clients such as simon property group, walmart,
+        costco on government relations projects. i spent my early career in startups, and now i am a part of an in-house
+        design team building internal tools.
+      </p>
+    </section>
+
+    <section class="principles">
+      <p class="eyebrow">MY GUIDING PRINCIPLES:</p>
+      <p><strong>Technology as a Human Practice.</strong> I ask not only what these technology can do, but who they serve, who they exclude, and how they shape relationships, identity, and knowledge.</p>
+      <p><strong>Sustainability as Responsibility.</strong> Ecological, social, and long-term considerations guide every choice. I aim to design systems, tools, and practices that endure responsibly rather than scale indiscriminately.</p>
+      <p><strong>Practice as Evolution.</strong> Research, art, and design are iterative: we reflect, unlearn, and grow continuously.</p>
+      <p><strong>Relationship, Connection, Identity.</strong> My artistic work centers on how technologies shape intimacy, belonging, and selfhood. I explore how people relate, to one another, to machines, and to systems of knowledge, and how identity is constructed, mediated, and transformed through technological interaction.</p>
+    </section>
+  </section>
+</AboutMeLayout>
+
+<style>
+  .about-me {
+    display: flex;
+    flex-direction: column;
+    gap: 2.3rem;
+    color: var(--text-primary);
+  }
+
+  .avatar {
+    width: var(--profile-avatar-size);
+    height: var(--profile-avatar-size);
+    border-radius: 9999px;
+    object-fit: cover;
+    display: block;
+  }
+
+  .avatar-link {
+    display: inline-block;
+  }
+
+  .intro {
+    margin: 0;
+    font-size: clamp(1.15rem, 2.8vw, 1.65rem);
+    line-height: 1.28;
+    letter-spacing: -0.02em;
+    font-weight: 400;
+  }
+
+  .detail h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.95rem;
+    line-height: 1.2;
+    font-weight: 700;
+    text-transform: lowercase;
+  }
+
+  .detail p {
+    margin: 0;
+    font-size: 1.07rem;
+    line-height: 1.45;
+    font-weight: 520;
+  }
+
+  .principles {
+    margin-top: 0.2rem;
+  }
+
+  .eyebrow {
+    margin: 0 0 1.15rem;
+    font-size: 0.9rem;
+    letter-spacing: 0.02em;
+    color: var(--text-tertiary);
+    font-weight: 520;
+  }
+
+  .principles p {
+    margin: 0 0 1rem;
+    font-size: 1rem;
+    line-height: 1.45;
+    color: var(--text-secondary);
+  }
+
+  .principles p strong {
+    color: var(--text-primary);
+  }
+
+  @media (max-width: 768px) {
+    .about-me {
+      gap: 2rem;
+    }
+
+    .detail h2 {
+      font-size: 1.8rem;
+    }
+  }
+</style>
