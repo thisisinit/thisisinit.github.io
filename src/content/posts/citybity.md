@@ -1,10 +1,24 @@
 ---
-title: 'Embedded Content'
-pubDate: '2025-06-06'
+title: 'Citybity '
+pubDate: '2026-04-06'
 ---
 
-Use these directives to embed media:
+Citybity is lorem ipsum dolor sit amet consectetur adipiscing elit. Sit amet consectetur adipiscing elit quisque faucibus ex. Adipiscing elit quisque faucibus ex sapien vitae pellentesque.
 
+---
+
+## The Challenge
+
+Sem placerat in id cursus mi pretium tellus. Tellus duis convallis tempus leo eu aenean sed. Sed diam urna tempor pulvinar vivamus fringilla lacus. Lacus nec metus bibendum egestas iaculis massa nisl. Nisl malesuada lacinia integer nunc posuere ut hendrerit.
+
+Sem placerat in id cursus mi pretium tellus. Tellus duis convallis tempus leo eu aenean sed. Sed diam urna tempor pulvinar vivamus fringilla lacus. Lacus nec metus bibendum egestas iaculis massa nisl. Nisl malesuada lacinia integer nunc posuere ut hendrerit.
+
+## Solution
+
+Conubia nostra inceptos himenaeos orci varius natoque penatibus. Montes nascetur ridiculus mus donec rhoncus eros lobortis. Maximus eget fermentum odio phasellus non purus est. Vestibulum fusce dictum risus blandit quis suspendisse aliquet. Ante condimentum neque at luctus nibh finibus facilisis. Ligula congue sollicitudin erat viverra ac tincidunt nam. Euismod quam justo lectus commodo augue arcu dignissim.
+
+---
+<!-- 
 ```
 ::link{url="https://xxxxx.xxx"}
 
@@ -70,4 +84,4 @@ then you don't need to set adapter before building.
 
 ::neodb{url="https://neodb.social/book/4BqQ5mhfKMHPND3L6hf0Qh"}
 
-::neodb{url="https://neodb.social/game/1hl18l0qD5UN93k8ZkCZ7Q"}
+::neodb{url="https://neodb.social/game/1hl18l0qD5UN93k8ZkCZ7Q"} -->
